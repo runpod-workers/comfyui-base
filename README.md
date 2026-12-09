@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Deprecated.** This repository is no longer maintained. ComfyUI has moved to
+> [runpod/containers/official-templates/comfyui](https://github.com/runpod/containers/tree/main/official-templates/comfyui).
+> Please file issues and open pull requests there.
+
 [![Watch the video](https://i3.ytimg.com/vi/JovhfHhxqdM/hqdefault.jpg)](https://www.youtube.com/watch?v=JovhfHhxqdM)
 
 Run the latest ComfyUI with CUDA 12.8. All dependencies are pre-installed in the image. On first boot, ComfyUI is copied to your workspace — when you see `[ComfyUI-Manager] All startup tasks have been completed.` in the logs, it's ready to use.
